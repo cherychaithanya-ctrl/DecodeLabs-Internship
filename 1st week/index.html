@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Lancer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <nav>
+        <img src="images/images/logo.png" alt="" class="logo">
+        <ul id="menu-links">
+            <li> <a href="index.html"> Home </a></li>
+            <li> <a href="services.html"> Services </a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+        <button class="nav-btn">Get Started <img src="images/images/arrow-white.png"> </button>
+        <img src="images/images/menu.png" class="menu-icon" onclick="toggleMenu()">
+    </nav>
+    <div class="header">
+        <div class="header-content">
+            <h1> <span>FREE</span> <br><span>LANCER</span> </h1>
+            <div class="btn-container">
+                <button class="btn-dark">Request call back <img src="images/images/phone.png"></button>
+                <button class="btn-light"><a href="about.html">Know more <img src="images/images/arrow-black.png"></a>
+                </button>
+            </div>
+            <p>Passionate UI/UX designers with 10+ years of experience.</p>
+        </div>
+
+        <img src="images/images/user.png" class="user-img">
+    </div>
+    <script>
+        let navbar = document.querySelector('nav');
+        let menuLinks = document.getElementById("menu-links");
+
+        function toggleMenu() {
+            menuLinks.classList.toggle('show-menu');
+        }
+
+
+
+        window.onscroll = function () {
+            if (window.scrollY > 0) {
+                navbar.style.background = '#eefff9';
+            }
+            else {
+                navbar.style.background = 'transparant';
+            }
+
+        }
+    </script>
+</body>
+
+</html>

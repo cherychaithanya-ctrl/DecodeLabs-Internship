@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <div class="logo"><img src="images/images/logo.png"></div>
+
+        <ul id="menu-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+        <button class="nav-btn">Get Started <img src="images/images/arrow-white.png"> </button>
+        <img src="images/images/menu.png" class="menu-icon" onclick="toggleMenu()">
+    </nav>
+
+    <script>
+        let navbar = document.querySelector('nav');
+        let menuLinks = document.getElementById("menu-links");
+
+        function toggleMenu() {
+            menuLinks.classList.toggle('show-menu');
+        }
+
+
+
+        window.onscroll = function () {
+            if (window.scrollY > 0) {
+                navbar.style.background = '#eefff9';
+            }
+            else {
+                navbar.style.background = 'transparant';
+            }
+
+        }
+    </script>
+
+    <!-- Services Section -->
+
+    <section class="services">
+
+        <h1>Our Services</h1>
+
+        <p>We provide high quality digital solutions for modern businesses.</p>
+
+        <div class="service-container">
+
+            <div class="card">
+                <div class="icon">💻</div>
+                <h2>Web Development</h2>
+                <p>Responsive and modern websites using HTML, CSS and JavaScript.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🎨</div>
+                <h2>UI/UX Design</h2>
+                <p>Creative and user-friendly interface designs for better experience.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">📱</div>
+                <h2>App Design</h2>
+                <p>Mobile app interface designs with clean and modern layouts.</p>
+            </div>
+
+            <div class="card">
+                <div class="icon">🚀</div>
+                <h2>Digital Marketing</h2>
+                <p>Helping businesses grow using SEO and online marketing strategies.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
